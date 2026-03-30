@@ -87,8 +87,6 @@ sudo systemctl start jenkins
 3. Route 100% traffic if stable
 4. Keep Lightsail as backup for 1 week
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
 
 ## **TASK 2: Security Assessment & Remediation**
 
@@ -155,8 +153,6 @@ P2 (Medium - Fix within 1 month):
    • **SSL termination**
    • **Security headers**
    • **WAF integration** (optional)
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 
 ## **Timeline & Cost Estimates**
